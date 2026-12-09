@@ -33,7 +33,7 @@ A web-based management system built with **Laravel** for a water refilling stati
 | Payments | Cash and GCash payment records |
 | Inventory | Filled and empty container stock |
 | Reports | Daily and period sales reports, best-selling products (Administration) |
-| Users | User accounts (Administration) |
+| Users | User accounts (Administration)(Employee)(User) |
 
 ## Tech Stack
 
