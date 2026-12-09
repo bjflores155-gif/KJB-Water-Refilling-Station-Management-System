@@ -87,8 +87,8 @@ Open http://localhost:8000 in the browser.
 
 | Role | Username / Email | Password |
 |---|---|---|
-| Admin | admin@waterstation.test | password |
-| Employee | employee@waterstation.test | password |
+| Admin | admin@waterstation.test | admin123 |
+| Employee | employee@waterstation.test | employee123 |
 
 Change the password before real use.
 
