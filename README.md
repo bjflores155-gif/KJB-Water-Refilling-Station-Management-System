@@ -104,4 +104,4 @@ Change the password before real use.
 
 ## Author
 
-[Your Name] (GitHub: [bjflores155-gif](https://github.com/bjflores155-gif))
+(GitHub: [bjflores155-gif](https://github.com/bjflores155-gif))
