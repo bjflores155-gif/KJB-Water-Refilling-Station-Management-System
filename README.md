@@ -2,7 +2,6 @@
 
 A web-based management system built with **Laravel** for a water refilling station. It replaces paper records: customers, products, orders, deliveries, payments and container inventory are recorded, tracked, reported and printed in one place.
 
-![Dashboard](docs/screenshots/dashboard.png)
 
 ## Features
 
@@ -21,13 +20,6 @@ A web-based management system built with **Laravel** for a water refilling stati
 - **Users:** manage system user accounts
 - Amounts shown in Philippine Peso (₱)
 
-## Screenshots
-
-### Orders
-![Orders](docs/screenshots/orders.png)
-
-### Sales Reports
-![Sales Reports](docs/screenshots/reports.png)
 
 ## Modules
 
@@ -45,7 +37,7 @@ A web-based management system built with **Laravel** for a water refilling stati
 
 ## Tech Stack
 
-- Laravel 11 (PHP) <!-- change to your Laravel version -->
+- Laravel (PHP)
 - MySQL database (XAMPP)
 - Blade templates
 - Chart.js for the dashboard charts
@@ -58,11 +50,11 @@ A web-based management system built with **Laravel** for a water refilling stati
 
 ## Installation
 
-```bash
+```
 git clone https://github.com/bjflores155-gif/KJB-Water-Refilling-Station-Management-System.git
 cd KJB-Water-Refilling-Station-Management-System
 composer install
-cp .env.example .env        # Windows: copy .env.example .env
+copy .env.example .env
 php artisan key:generate
 ```
 
@@ -77,27 +69,27 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Create the tables and the default admin account:
+Create the tables:
 
-```bash
-php artisan migrate --seed
+```
+php artisan migrate
 ```
 
 ## Run the System
 
-```bash
+```
 php artisan serve
 ```
 
 Open http://localhost:8000 in the browser.
 
-## Default Admin Account
+## Sample Account
 
-| Role | Email / Username | Password |
+| Role | Username / Email | Password |
 |---|---|---|
-| Admin | admin@example.com | password |
+| Admin | your admin login | your admin password |
 
-**Change this password immediately after first login.**
+Change the password before real use.
 
 ## Important Files
 
@@ -112,4 +104,4 @@ Open http://localhost:8000 in the browser.
 
 ## Author
 
-**Your Real Name** · GitHub: [@bjflores155-gif](https://github.com/bjflores155-gif)
+[Your Name] (GitHub: [bjflores155-gif](https://github.com/bjflores155-gif))
