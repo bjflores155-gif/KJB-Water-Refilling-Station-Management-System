@@ -45,7 +45,7 @@ A web-based management system built with **Laravel** for a water refilling stati
 
 ## Tech Stack
 
-- Laravel (PHP)
+- Laravel 11 (PHP) <!-- change to your Laravel version -->
 - MySQL database (XAMPP)
 - Blade templates
 - Chart.js for the dashboard charts
@@ -58,11 +58,11 @@ A web-based management system built with **Laravel** for a water refilling stati
 
 ## Installation
 
-```
+```bash
 git clone https://github.com/bjflores155-gif/KJB-Water-Refilling-Station-Management-System.git
 cd KJB-Water-Refilling-Station-Management-System
 composer install
-copy .env.example .env
+cp .env.example .env        # Windows: copy .env.example .env
 php artisan key:generate
 ```
 
@@ -77,27 +77,27 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Create the tables:
+Create the tables and the default admin account:
 
-```
-php artisan migrate
+```bash
+php artisan migrate --seed
 ```
 
 ## Run the System
 
-```
+```bash
 php artisan serve
 ```
 
 Open http://localhost:8000 in the browser.
 
-## Sample Account
+## Default Admin Account
 
-| Role | Username / Email | Password |
+| Role | Email / Username | Password |
 |---|---|---|
-| Admin | your admin login | your admin password |
+| Admin | admin@example.com | password |
 
-Change the password before real use.
+**Change this password immediately after first login.**
 
 ## Important Files
 
@@ -112,4 +112,4 @@ Change the password before real use.
 
 ## Author
 
-[Your Name] (GitHub: [bjflores155-gif](https://github.com/bjflores155-gif))
+**Your Real Name** · GitHub: [@bjflores155-gif](https://github.com/bjflores155-gif)
