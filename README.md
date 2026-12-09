@@ -44,53 +44,74 @@ A web-based management system built with **Laravel** for a water refilling stati
 
 ## Requirements
 
-- PHP 8.1 or newer
+- PHP 8.2 or newer
 - Composer
-- XAMPP (Apache and MySQL)
+- MySQL (XAMPP or Laragon works)
 
 ## Installation
 
-```
-git clone https://github.com/bjflores155-gif/KJB-Water-Refilling-Station-Management-System.git
+1. Clone the project and open the folder:
+
+```bash
+git clone <your-repo-url>
 cd KJB-Water-Refilling-Station-Management-System
+```
+
+2. Install dependencies:
+
+```bash
 composer install
+```
+
+3. Create the environment file and app key:
+
+```bash
 copy .env.example .env
 php artisan key:generate
 ```
 
-Start **Apache** and **MySQL** in XAMPP. Open phpMyAdmin (http://localhost/phpmyadmin), create an empty database, and set its name in `.env`:
+4. Start MySQL (XAMPP Control Panel), then open `.env` and set:
 
 ```
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=your_database_name
+DB_DATABASE=waterstation
 DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Create the tables:
+5. Create the tables and sample accounts. When asked to create the
+   `waterstation` database, answer `yes`:
 
-```
+```bash
 php artisan migrate
+php artisan db:seed
 ```
 
 ## Run the System
 
-```
+```bash
 php artisan serve
 ```
 
-Open http://localhost:8000 in the browser.
+Open http://localhost:8000 in the browser and keep the terminal open.
 
-## Sample Account
+## Sample Accounts
 
-| Role | Username / Email | Password |
-|---|---|---|
-| Admin | admin@waterstation.test | admin123 |
+| Role     | Email                    | Password    |
+|----------|--------------------------|-------------|
+| Admin    | admin@waterstation.test  | admin123    |
 | Employee | employee@waterstation.test | employee123 |
 
-Change the password before real use.
+Change these passwords before real use.
+
+## Troubleshooting
+
+- **Could not open input file: artisan:** you're in the wrong folder. `cd` into the project folder first.
+- **Database does not exist / connection refused:** start MySQL in XAMPP and check the `DB_` values in `.env`.
+- **No application encryption key:** run `php artisan key:generate`.
+- **Login doesn't work:** run `php artisan db:seed` to create the sample accounts.
 
 ## Important Files
 
